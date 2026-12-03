@@ -1,12 +1,12 @@
 # Each repo below is its own independent git repo (own remote, own
 # history/tags) nested inside this repo's working tree for convenience —
 # not tracked here, same pattern the top-level z-repo uses.
-/eez-ea-ps2k/
-/eez-keysight-34465a/
-/eez-rigol-dho924s/
-/eez-rigol-mho98/
-/eez-protocol-decode/
-/eez-alien-dp100/
-/eez-alien-el15/
+# Ignore every subdirectory by default: the explicit list that used to live here
+# went stale when the instrument repos were renamed from vendor- to
+# function-prefixed names, so six nested repos silently became untracked noise.
+# A blanket rule cannot go stale on a rename. Un-ignore what this repo owns.
+/*/
+!/docs/
+!/tools/
 
 .DS_Store
